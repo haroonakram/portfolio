@@ -123,4 +123,4 @@ npm start
 
 MIT — yours to fork, tweak, ship.
 
-Built by Claude for Haroon Akram, April 2026.
+Built by Haroon Akram, April 2026.
